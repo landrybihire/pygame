@@ -1,0 +1,17 @@
+{
+    "snake_color": "YELLOW",
+    "high_score": 35,
+    "difficulty": "Normal",
+    "total_food_eaten": 43,
+    "used_powerups": [
+        "INVINCIBLE",
+        "DOUBLE_POINTS",
+        "SHRINK"
+    ],
+    "achievements": [
+        "SCORE_10",
+        "COLLECTOR",
+        "TRON_WIN"
+    ],
+    "leaderboard": []
+}
