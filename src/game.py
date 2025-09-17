@@ -13,7 +13,10 @@ def classic_snake_mode(screen, clock, difficulty):
     fps = base_fps
 
     def reset_game():
-        snake = Snake(initial_length=5)
+        player_color = COLOR_MAP[GAME_DATA["snake_color"]]
+        start_x = WINDOW_WIDTH // 2 // SEGMENT_SIZE * SEGMENT_SIZE
+        start_y = WINDOW_HEIGHT // 2 // SEGMENT_SIZE * SEGMENT_SIZE
+        snake = Snake((start_x, start_y), 'RIGHT', player_color, initial_length=5)
         food = Food(snake.segments)
         power_ups = []
         active_effects = {}

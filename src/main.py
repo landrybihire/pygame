@@ -5,7 +5,7 @@ import random
 from ui import *
 from ai import AIController
 from game import classic_snake_mode
-from models import PowerUp
+from models import PowerUp, Snake
 from config import *
 from events import handle_events
 
