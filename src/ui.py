@@ -11,6 +11,12 @@ def draw_background(surface):
         surface.blit(BACKGROUND_IMAGE, (0,0))
     else:
         surface.fill(BLACK)
+    
+    # Draw grid
+    for x in range(0, WINDOW_WIDTH, SEGMENT_SIZE):
+        pygame.draw.line(surface, GRID_COLOR, (x, 0), (x, WINDOW_HEIGHT))
+    for y in range(0, WINDOW_HEIGHT, SEGMENT_SIZE):
+        pygame.draw.line(surface, GRID_COLOR, (0, y), (WINDOW_WIDTH, y))
 
 def draw_snake(surface, snake):
     snake_color = COLOR_MAP[GAME_DATA["snake_color"]]
